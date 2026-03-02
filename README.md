@@ -1,16 +1,16 @@
 ```markdown
 # CyberTrace v1.0
-**infoTools.py** est un script Python interactif conçu pour **Termux** (Android) ou tout environnement Linux.  
+CyberTrace.py est un script Python interactif conçu pour *Termux* (Android) ou tout environnement Linux.  
 Il offre un ensemble d'outils pour la collecte d'informations réseau et système, adaptés à la **cybersécurité éthique** et à l'apprentissage.
 
 ## ✨ Fonctionnalités
 
 ### Outils Réseau
-- 📍 **Localiser une IP** (géolocalisation avec Google Maps link)
-- 🌐 **Voir votre IP publique**
-- 🛰 **Traceroute**
-- 📡 **Ping**
-- 🔍 **Whois lookup**
+- 📍 *Localiser une IP* (géolocalisation avec Google Maps link)
+- 🌐 *Voir votre IP publique*
+- 🛰 *Traceroute*
+- 📡 *Ping*
+- 🔍 *Whois lookup*
 
 ### Outils Système & Réseau
 - `ifconfig` → Voir IP locale et interfaces réseau
